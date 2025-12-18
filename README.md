@@ -1,0 +1,204 @@
+# 🚀 Code Compiler IDE
+
+A modern, VS Code-inspired web-based IDE for compiling and running code in multiple programming languages. Built with React, TypeScript, and Monaco Editor.
+
+![License](https://img.shields.io/badge/license-MIT-blue.svg)
+![React](https://img.shields.io/badge/React-18+-61DAFB.svg)
+![TypeScript](https://img.shields.io/badge/TypeScript-5+-3178C6.svg)
+
+## ✨ Features
+
+### 🎯 Core Functionality
+- **Multi-language Support**: C, C++, Java, JavaScript, Python
+- **Real-time Code Execution**: Compile and run code instantly
+- **Monaco Editor**: Full-featured code editor with syntax highlighting
+- **File Management**: Create, edit, delete, and organize files
+- **Workspace Persistence**: Auto-save your work locally
+
+### 🎨 User Interface
+- **VS Code-like Layout**: Familiar interface for developers
+- **Resizable Panels**: Customize your workspace layout
+- **File Explorer**: Navigate and manage your project files
+- **Integrated Terminal**: Input/output handling
+- **Status Bar**: Quick access to common actions
+- **Responsive Design**: Works on desktop and mobile devices
+
+### ⚡ Developer Experience
+- **Keyboard Shortcuts**: Efficient workflow with hotkeys
+- **Auto-save**: Never lose your work
+- **Error Handling**: Clear error messages and debugging info
+- **File Icons**: Language-specific file icons
+- **Syntax Highlighting**: Beautiful code presentation
+
+## 🛠️ Tech Stack
+
+- **Frontend**: React 18+ with TypeScript
+- **Backend**: Vercel Serverless Functions
+- **Editor**: Monaco Editor (VS Code's editor)
+- **Styling**: Tailwind CSS
+- **Icons**: Lucide React
+- **Build Tool**: Vite
+- **Code Execution**: Piston API + Custom endpoints
+- **Deployment**: Vercel
+
+## 🚀 Quick Start
+
+### Prerequisites
+- Node.js 16+ and npm/yarn
+- Modern web browser
+
+### Installation
+
+1. **Clone the repository**
+```bash
+git clone <repository-url>
+cd compiler
+```
+
+2. **Install dependencies**
+```bash
+npm install
+# or
+yarn install
+```
+
+3. **Start development server**
+```bash
+npm run dev
+# or
+yarn dev
+```
+
+4. **Open in browser**
+```
+http://localhost:5173
+```
+
+### Production Build
+
+```bash
+npm run build
+npm run preview
+```
+
+### Deploy to Vercel
+
+1. **Install Vercel CLI**
+```bash
+npm i -g vercel
+```
+
+2. **Deploy**
+```bash
+vercel --prod
+```
+
+Or connect your GitHub repository to Vercel for automatic deployments.
+
+## 📖 Usage Guide
+
+### Creating Files
+1. Click the Explorer button in the status bar
+2. Use the `+` button to create new files
+3. Supported extensions: `.c`, `.cpp`, `.java`, `.js`, `.py`
+
+### Running Code
+1. Open or create a file
+2. Write your code
+3. Press `Ctrl+Enter` or click the Run button
+4. View output in the terminal panel
+
+### File Management
+- **Create**: Right-click in explorer → New File/Folder
+- **Rename**: Right-click file → Rename
+- **Delete**: Select file → Press `Delete` key
+- **Duplicate**: Right-click file → Duplicate
+
+## ⌨️ Keyboard Shortcuts
+
+| Shortcut | Action |
+|----------|--------|
+| `Ctrl+S` | Save current file |
+| `Ctrl+Enter` | Run code |
+| `Ctrl+W` | Close current tab |
+| `Ctrl+Shift+E` | Toggle file explorer |
+| `Ctrl+\`` | Toggle terminal |
+| `Ctrl+,` | Open settings |
+| `Delete` | Delete selected file |
+
+## 🎯 Supported Languages
+
+| Language | Extension | Features |
+|----------|-----------|----------|
+| **C** | `.c` | GCC compilation, stdio support |
+| **C++** | `.cpp`, `.cc`, `.cxx` | G++ compilation, STL support |
+| **Java** | `.java` | JDK compilation, main class detection |
+| **JavaScript** | `.js` | Node.js runtime, ES6+ support |
+| **Python** | `.py` | Python 3.x, standard library |
+
+## 🏗️ Project Structure
+
+```
+src/
+├── components/
+│   ├── IDE/
+│   │   ├── CodeCompiler.tsx    # Main IDE component
+│   │   ├── FileExplorer.tsx    # File management
+│   │   ├── EditorPane.tsx      # Code editor
+│   │   ├── EditorTabs.tsx      # Tab management
+│   │   ├── TerminalPanel.tsx   # Input/output
+│   │   ├── StatusBar.tsx       # Status and controls
+│   │   └── ActivityBar.tsx     # Side navigation
+│   └── compilermonocoeditor.tsx
+├── services/
+│   ├── workspaceService.ts     # File system management
+│   └── codeExecutor.ts         # Code compilation/execution
+├── utils/
+│   ├── fileUtils.ts           # File type detection
+│   └── toast.ts               # Notifications
+└── types/
+    └── index.ts               # TypeScript definitions
+```
+
+## 🔧 Configuration
+
+### Editor Settings
+- **Font Size**: Adjustable via Settings panel
+- **Theme**: Dark theme (VS Code style)
+- **Auto-save**: Enabled by default
+
+### Layout Customization
+- **Panel Sizes**: Drag borders to resize
+- **Explorer Width**: 25% of screen when opened
+- **Terminal Height**: Adjustable via drag
+
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit changes (`git commit -m 'Add amazing feature'`)
+4. Push to branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
+
+## 📝 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## 🙏 Acknowledgments
+
+- [Monaco Editor](https://microsoft.github.io/monaco-editor/) - The code editor
+- [React](https://reactjs.org/) - UI framework
+- [Tailwind CSS](https://tailwindcss.com/) - Styling
+- [Lucide](https://lucide.dev/) - Icons
+- [Vite](https://vitejs.dev/) - Build tool
+
+## 📞 Support
+
+If you encounter any issues or have questions:
+1. Check the [Issues](../../issues) page
+2. Create a new issue with detailed information
+3. Include browser version and error messages
+
+---
+
+**Made with ❤️ for developers who love clean, efficient coding environments.**
